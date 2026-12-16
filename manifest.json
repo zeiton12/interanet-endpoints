@@ -1,0 +1,31 @@
+{
+ "endpoints": {
+  "api": "https://app.interanetgo.ir",
+  "download": "https://dl.interanetgo.ir",
+  "health": "https://health.interanetgo.ir",
+  "livekit": "wss://livekit.interanetgo.ir",
+  "media": {
+   "stun": [
+    "stun:87.236.212.203:3478"
+   ],
+   "turn": [
+    "turns:turn.interanetgo.ir:443?transport=tcp",
+    "turn:87.236.212.203:3478?transport=udp"
+   ]
+  }
+ },
+ "signatures": [
+  {
+   "key_id": "b600306cfa76723f",
+   "sig": "334uz4U/wae5fcQAgSXOAdGf6ygXAsCsLDjYPEZ6rE7XTV6cmAA4kD0B/IT/Mc0QUz6LMENS6pUonUrFMiWKCA=="
+  }
+ ],
+ "trust": {
+  "expires_at": "2027-03-16T00:00:00Z",
+  "issued_at": "2026-12-16T00:00:00Z",
+  "key_id": "b600306cfa76723f",
+  "root_version": 1,
+  "schema": 2,
+  "version": 1
+ }
+}
