@@ -50,8 +50,9 @@ def main(manifest_path="manifest.json", key_path="keys/test-online.pub"):
         from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
         import base64, hashlib
     except ImportError:
-        print("PARTIAL: cryptography not installed; schema checked, signature not verified")
-        return 0
+        # Fail closed: an unverified manifest is never reported as valid.
+        print("UNVERIFIED: cryptography not installed; signature was NOT checked")
+        return 2
     body = {"trust": trust, "endpoints": endpoints}
     data = b"InTeraNet-Endpoints-v2\n" + _jcs(body).encode("utf-8")
     pub = bytes.fromhex(open(key_path).read().strip())
